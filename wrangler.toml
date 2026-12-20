@@ -4,6 +4,3 @@ pages_build_output_dir = "dist"
 
 [vars]
 APP_ENV = "production"
-
-[assets]
-directory = "./dist"
