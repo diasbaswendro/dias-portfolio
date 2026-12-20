@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dias Ery Baswendro — GIS Senior Engineer &amp; Geospatial Data Portfolio</title>
+  <meta name="description" content="Portofolio geospasial dan rekayasa data Dias Ery Baswendro. 14+ tahun pengalaman GIS, analitik data, arsitektur QA POI skala jutaan, dan peta karier OpenFreeMap." />
+  <meta name="author" content="Dias Ery Baswendro" />
+  <meta name="theme-color" content="#E6F4F7" id="meta-theme-color" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('db_theme_mode');
+        var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var resolved = (saved === 'dark' || saved === 'light') ? saved : (sysDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', resolved);
+        var mt = document.getElementById('meta-theme-color');
+        if (mt) mt.setAttribute('content', resolved === 'dark' ? '#041421' : '#E6F4F7');
+      } catch (e) {}
+    })();
+  </script>
+  <meta property="og:title" content="Dias Ery Baswendro — GIS Senior Engineer" />
+  <meta property="og:description" content="14+ tahun membangun sistem data spasial, QA POI skala produksi, dan otomasi AI lokal." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+
+  <!-- Editorial & Technical Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- MapLibre GL JS (renders OpenFreeMap vector tiles) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" crossorigin="anonymous" />
+
+  <!-- Compiled Editorial Stylesheet -->
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <div id="root">
+    <noscript>
+      <div style="padding:2rem;font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;">
+        <h1>Dias Ery Baswendro</h1>
+        <p>GIS Senior Engineer · Jakarta Selatan, Indonesia. Aktifkan JavaScript untuk melihat peta karier OpenFreeMap dan studi kasus interaktif.</p>
+      </div>
+    </noscript>
+  </div>
+
+  <!-- Pre-compiled Production Runtime: React 18 + MapLibre GL JS -->
+  <script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js" crossorigin="anonymous"></script>
+
+  <!-- Modular Portfolio Bundle (Zero runtime Babel transpilation) -->
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/icons.js"></script>
+  <script src="./assets/js/visuals.js"></script>
+  <script src="./assets/js/career-map.js"></script>
+  <script src="./assets/js/river-contours.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
